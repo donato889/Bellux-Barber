@@ -1,0 +1,131 @@
+.puntos-dueno {
+    width: 100%;
+    color: #f5f5f5;
+}
+
+.puntos-titulo {
+    margin: 0 0 8px;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.puntos-descripcion {
+    margin: 0 0 25px;
+    color: #888;
+    font-size: 13px;
+}
+
+.puntos-lista {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 18px;
+}
+
+.puntos-card {
+    padding: 22px;
+    border: 1px solid #353535;
+    border-radius: 10px;
+    background: linear-gradient(145deg, #222, #1a1a1a);
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.puntos-card:hover {
+    border-color: rgba(214, 182, 92, 0.4);
+    transform: translateY(-2px);
+}
+
+.puntos-card-superior {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding-bottom: 17px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid #353535;
+}
+
+.puntos-inicial {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: rgba(214, 182, 92, 0.13);
+    color: #d6b65c;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+}
+
+.puntos-card-superior h3 {
+    margin: 0;
+    color: #f5f5f5;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.puntos-card-superior span {
+    display: block;
+    margin-top: 5px;
+    color: #888;
+    font-size: 11px;
+}
+
+.puntos-resumen {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.puntos-dato {
+    padding: 14px;
+    border: 1px solid #353535;
+    border-radius: 8px;
+    background: #191919;
+}
+
+.puntos-dato span {
+    display: block;
+    color: #888;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.puntos-dato strong {
+    display: block;
+    margin-top: 8px;
+    color: #e2c46e;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.puntos-dato.utilizados strong {
+    color: #ccc;
+}
+
+.puntos-vacio,
+.puntos-cargando,
+.puntos-error {
+    padding: 30px 20px;
+    border: 1px dashed #444;
+    border-radius: 10px;
+    color: #999;
+    text-align: center;
+    font-size: 13px;
+}
+
+.puntos-error {
+    border-color: rgba(190, 75, 75, 0.3);
+    color: #e58b8b;
+}
+
+@media (max-width: 600px) {
+    .puntos-lista {
+        grid-template-columns: 1fr;
+    }
+
+    .puntos-card {
+        padding: 18px;
+    }
+}

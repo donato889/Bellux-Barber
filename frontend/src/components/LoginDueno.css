@@ -1,0 +1,219 @@
+.contenedor-login-dueno {
+    width: min(90%, 440px);
+    margin: 40px auto;
+    padding: 2px;
+    box-sizing: border-box;
+    border-radius: 13px;
+    background: linear-gradient(
+        145deg,
+        #d6b65c,
+        #78612d,
+        #d6b65c
+    );
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+}
+
+
+
+.form-dueno {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    padding: 32px;
+    box-sizing: border-box;
+    border-radius: 11px;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 10% 10%, #555555 0%, transparent 42%),
+        radial-gradient(circle at 95% 90%, #655638 0%, transparent 35%),
+        linear-gradient(135deg, #383838 0%, #151515 50%, #303030 100%) !important;
+
+    box-shadow: inset 0 0 50px rgba(0, 0, 0, 0.45);
+}
+
+.form-dueno::before {
+    content: "";
+    position: absolute;
+    top: -100px;
+    right: -70px;
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.13);
+    filter: blur(55px);
+    pointer-events: none;
+}
+
+
+
+.marca-dueno {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.marca-dueno span {
+    color: #d6b65c;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.marca-dueno div {
+    width: 42px;
+    height: 2px;
+    background: #d6b65c;
+}
+
+.icono-dueno {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    margin: 5px auto;
+    border: 1px solid rgba(214, 182, 92, 0.5);
+    border-radius: 50%;
+    background: rgba(214, 182, 92, 0.08);
+}
+
+.icono-dueno span {
+    color: #d6b65c;
+    font-size: 30px;
+}
+
+.form-dueno h2 {
+    margin: 0;
+    color: #f5f5f5;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+}
+
+.descripcion-dueno {
+    margin: 0 0 15px;
+    color: #aaa;
+    text-align: center;
+    font-size: 13px;
+}
+
+.form-dueno label {
+    color: #e5e5e5;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-dueno input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 14px;
+    border: 1px solid #444;
+    border-radius: 6px;
+    background: #242424;
+    color: #f5f5f5;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+.form-dueno input::placeholder {
+    color: #888;
+}
+
+.form-dueno input:focus {
+    border-color: #d6b65c;
+    background: #292929;
+    box-shadow: 0 0 0 3px rgba(214, 182, 92, 0.12);
+}
+
+.btn-ingresar-dueno {
+    margin-top: 10px;
+    padding: 14px;
+    border: 1px solid #d6b65c;
+    border-radius: 6px;
+    background: linear-gradient(135deg, #e2c46e, #c5a448);
+    color: #171717;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.btn-ingresar-dueno:hover {
+    background: transparent;
+    color: #e2c46e;
+    transform: translateY(-2px);
+}
+
+.btn-volver-dueno {
+    padding: 11px;
+    border: 1px solid #444;
+    border-radius: 6px;
+    background: transparent;
+    color: #ccc;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.btn-volver-dueno:hover {
+    border-color: #d6b65c;
+    color: #d6b65c;
+}
+
+.error-dueno {
+    margin: 2px 0;
+    color: #ff7777;
+    text-align: center;
+    font-size: 13px;
+}
+
+.pie-dueno {
+    margin-top: 12px;
+    padding-top: 15px;
+    border-top: 1px solid #353535;
+    color: #777;
+    text-align: center;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.contenedor-login-dueno {
+    background: linear-gradient(
+        135deg,
+        #555555,
+        #222222,
+        #806b3d,
+        #171717
+    ) !important;
+    padding: 5px !important;
+}
+
+.form-dueno {
+    background: 
+        radial-gradient(ellipse at top left, #666666 0%, transparent 55%),
+        radial-gradient(ellipse at bottom right, #806b3d 0%, transparent 50%),
+        #202020 !important;
+    background-color: #202020 !important;
+}
+
+@media (max-width: 480px) {
+    .contenedor-login-dueno {
+        width: calc(100% - 28px);
+        max-width: 440px;
+    }
+
+    .form-dueno {
+        padding: 26px 21px;
+    }
+
+    .form-dueno h2 {
+        font-size: 24px;
+    }
+}

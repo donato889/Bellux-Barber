@@ -1,0 +1,537 @@
+.cuenta-cliente {
+    width: min(650px, 90vw);
+    min-height: 600px;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 30px;
+    background: #ffffff;
+    color: #292929;
+    border: 1px solid rgba(214, 182, 92, 0.55);
+    border-radius: 14px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18);
+}
+
+.cuenta-cliente::-webkit-scrollbar {
+    width: 7px;
+}
+
+.cuenta-cliente::-webkit-scrollbar-thumb {
+    background: #c5a448;
+    border-radius: 10px;
+}
+
+.cuenta-cliente::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.cuenta-encabezado {
+    position: relative;
+    text-align: center;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.cuenta-volver {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: transparent;
+    color: #555555;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+.cuenta-volver:hover {
+    color: #a1843e;
+}
+
+.cuenta-volver span {
+    font-size: 18px;
+    margin-right: 4px;
+}
+
+.cuenta-titulo {
+    padding-top: 12px;
+}
+
+.cuenta-etiqueta {
+    display: block;
+    color: #a1843e;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 7px;
+}
+
+.cuenta-titulo h1 {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    color: #202020;
+}
+
+.cuenta-titulo p {
+    margin: 7px 0 0;
+    color: #888888;
+    font-size: 13px;
+}
+
+.cuenta-perfil {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    background: linear-gradient(135deg, #f8f8f8, #eeeeee);
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.cuenta-avatar {
+    flex-shrink: 0;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #d6b65c, #b59647);
+    color: #202020;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: bold;
+    border: 3px solid #ffffff;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.cuenta-datos-perfil {
+    min-width: 0;
+    flex: 1;
+}
+
+.cuenta-datos-perfil .cuenta-etiqueta {
+    margin-bottom: 5px;
+}
+
+.cuenta-perfil h2 {
+    font-size: 18px;
+    margin: 0;
+    color: #242424;
+}
+
+.cuenta-perfil p {
+    color: #777777;
+    margin: 6px 0 0;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.cuenta-perfil-icono {
+    width: 25px;
+    height: 25px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e9f3e9;
+    color: #4c8a55;
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.cuenta-seccion {
+    background: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.035);
+}
+
+.cuenta-seccion-titulo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.cuenta-seccion h2 {
+    font-size: 18px;
+    color: #252525;
+    margin: 0;
+}
+
+.cuenta-icono-seccion {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f6f1e5;
+    color: #a1843e;
+    border-radius: 8px;
+    font-size: 19px;
+}
+
+.cuenta-puntos {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 20px 0;
+    padding: 17px;
+    background: #f8f6f0;
+    border-radius: 8px;
+    border-left: 3px solid #d6b65c;
+}
+
+.cuenta-numero {
+    font-family: Georgia, serif;
+    font-size: 39px;
+    font-weight: bold;
+    color: #a1843e;
+}
+
+.cuenta-puntos strong {
+    display: block;
+    color: #333333;
+    font-size: 14px;
+}
+
+.cuenta-puntos p {
+    color: #888888;
+    font-size: 12px;
+    margin: 5px 0 0;
+}
+
+.cuenta-beneficios {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.cuenta-beneficios div {
+    background: #f7f7f7;
+    border: 1px solid #eeeeee;
+    padding: 15px;
+    border-radius: 8px;
+    transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.cuenta-beneficios div:hover {
+    border-color: #d6b65c;
+    transform: translateY(-2px);
+}
+
+.cuenta-beneficios strong {
+    color: #a1843e;
+    font-size: 20px;
+}
+
+.cuenta-beneficios p {
+    color: #777777;
+    font-size: 12px;
+    margin: 6px 0 0;
+}
+
+
+.cuenta-boton-canjear {
+    width: 100%;
+    margin-top: 13px;
+    padding: 10px;
+    background: #292929;
+    color: #ffffff;
+    border: 1px solid #292929;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 700;
+    transition: all 0.25s ease;
+}
+
+.cuenta-boton-canjear:hover:not(:disabled) {
+    background: #d6b65c;
+    color: #202020;
+    border-color: #d6b65c;
+}
+
+.cuenta-boton-canjear:disabled {
+    background: #e5e5e5;
+    color: #999999;
+    border-color: #e5e5e5;
+    cursor: not-allowed;
+}
+
+.cuenta-mensaje-canje {
+    margin: 14px 0 0;
+    padding: 11px;
+    border-radius: 7px;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.cuenta-mensaje-canje.exitoso {
+    background: #e9f4eb;
+    color: #397448;
+}
+
+.cuenta-mensaje-canje.error {
+    background: #fbeaea;
+    color: #a33b3b;
+}
+
+
+.cuenta-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cuenta-tarjeta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    background: #f8f8f8;
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+    transition: border-color 0.25s ease, background 0.25s ease;
+}
+
+.cuenta-tarjeta:hover {
+    background: #ffffff;
+    border-color: #d6b65c;
+}
+
+.cuenta-tarjeta-info {
+    min-width: 0;
+}
+
+.cuenta-tarjeta strong {
+    display: block;
+    color: #292929;
+    font-size: 14px;
+}
+
+.cuenta-tarjeta p {
+    color: #777777;
+    font-size: 12px;
+    margin: 6px 0 0;
+}
+
+.cuenta-estado {
+    flex-shrink: 0;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 7px 10px;
+    border-radius: 20px;
+    background: #eeeeee;
+    color: #555555;
+    white-space: nowrap;
+}
+
+.cuenta-estado.disponible {
+    color: #397448;
+    background: #e9f4eb;
+}
+
+.cuenta-estado.utilizado {
+    color: #777777;
+    background: #eeeeee;
+}
+
+.cuenta-vacio {
+    color: #888888;
+    font-size: 13px;
+    line-height: 1.5;
+    padding: 12px 0 2px;
+    margin: 0;
+}
+
+.cuenta-seccion-turnos {
+    padding: 0;
+    overflow: hidden;
+}
+
+.cuenta-turnos-desplegable {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px;
+    background: #ffffff;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    transition: background 0.25s ease;
+}
+
+.cuenta-turnos-desplegable:hover {
+    background: #faf8f2;
+}
+
+.cuenta-turnos-desplegable .cuenta-seccion-titulo {
+    flex: 1;
+}
+
+.cuenta-cantidad {
+    min-width: 27px;
+    height: 27px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f5f0e4;
+    color: #947733;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.cuenta-flecha {
+    color: #9b7d35;
+    font-size: 23px;
+    transition: transform 0.25s ease;
+}
+
+.cuenta-flecha.abierta {
+    transform: rotate(180deg);
+}
+
+.cuenta-turnos-contenido {
+    padding: 0 20px 20px;
+    border-top: 1px solid #eeeeee;
+    animation: desplegar-turnos 0.25s ease;
+}
+
+.cuenta-turnos-contenido .cuenta-lista {
+    padding-top: 15px;
+}
+
+.cuenta-cerrar {
+    width: 100%;
+    padding: 13px;
+    margin-top: 5px;
+    background: #292929;
+    color: #ffffff;
+    border: 1px solid #292929;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    transition: all 0.25s ease;
+}
+
+.cuenta-cerrar:hover {
+    background: #ffffff;
+    color: #292929;
+    border-color: #d6b65c;
+}
+
+.cuenta-pie {
+    text-align: center;
+    color: #aaaaaa;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin: 20px 0 0;
+}
+
+.cuenta-mensaje {
+    padding: 25px;
+    color: #333333;
+    background: #ffffff;
+    border-radius: 10px;
+}
+
+.cuadro-reserva:has(.cuenta-cliente) {
+    width: auto;
+    max-width: 700px;
+    max-height: 90vh;
+    overflow: visible;
+}
+
+.cuenta-info-puntos {
+    margin: 15px 0;
+    padding: 13px 15px;
+    background: #f7f4eb;
+    border-left: 3px solid #d6b65c;
+    border-radius: 5px;
+    color: #555;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+@keyframes desplegar-turnos {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 500px) {
+    .cuenta-cliente {
+        width: 90vw;
+        padding: 18px;
+        max-height: 85vh;
+    }
+
+    .cuenta-titulo h1 {
+        font-size: 25px;
+    }
+
+    .cuenta-perfil {
+        padding: 15px;
+        gap: 11px;
+    }
+
+    .cuenta-avatar {
+        width: 46px;
+        height: 46px;
+        font-size: 21px;
+    }
+
+    .cuenta-perfil h2 {
+        font-size: 15px;
+    }
+
+    .cuenta-seccion {
+        padding: 15px;
+    }
+
+    .cuenta-seccion-turnos {
+        padding: 0;
+    }
+
+    .cuenta-turnos-desplegable {
+        padding: 15px;
+    }
+
+    .cuenta-turnos-contenido {
+        padding: 0 15px 15px;
+    }
+
+    .cuenta-beneficios {
+        grid-template-columns: 1fr;
+    }
+
+    .cuenta-tarjeta {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .cuenta-estado {
+        align-self: flex-start;
+    }
+}

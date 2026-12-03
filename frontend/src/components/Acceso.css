@@ -1,0 +1,132 @@
+.form-acceso.acceso-cliente {
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    padding: 32px;
+    background: #ffffff;
+    border-radius: 12px;
+    color: #222;
+}
+
+.acceso-marca {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.acceso-marca span {
+    color: #9b7d35;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.acceso-marca div {
+    width: 42px;
+    height: 2px;
+    background: #d6b65c;
+}
+
+.form-acceso.acceso-cliente h2 {
+    color: #171717;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    margin: 0;
+}
+
+.acceso-descripcion {
+    color: #777;
+    text-align: center;
+    font-size: 13px;
+    margin: 0 0 13px;
+}
+
+.form-acceso.acceso-cliente label {
+    color: #333;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-acceso.acceso-cliente input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 14px;
+    border: 1px solid #dedede;
+    border-radius: 6px;
+    background: #fafafa;
+    color: #222;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+.form-acceso.acceso-cliente input:focus {
+    border-color: #c5a448;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(214, 182, 92, 0.13);
+}
+
+.form-acceso.acceso-cliente input::placeholder {
+    color: #aaa;
+}
+
+.form-acceso.acceso-cliente .btn-acceso-principal {
+    margin-top: 10px;
+    padding: 14px;
+    border: 1px solid #c5a448;
+    border-radius: 6px;
+    background: linear-gradient(135deg, #e2c46e, #c5a448);
+    color: #171717;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.form-acceso.acceso-cliente .btn-acceso-principal:hover {
+    background: #171717;
+    color: #e2c46e;
+    transform: translateY(-2px);
+}
+
+.form-acceso.acceso-cliente .acceso-pie {
+    margin: 9px 0 0;
+    color: #777;
+    text-align: center;
+    font-size: 13px;
+}
+
+.form-acceso.acceso-cliente .enlace-acceso {
+    padding: 0;
+    color: #9b7d35;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.form-acceso.acceso-cliente .enlace-acceso:hover {
+    color: #171717;
+    text-decoration: underline;
+}
+
+.form-acceso.acceso-cliente .error-acceso {
+    margin: 2px 0;
+    color: #c0392b !important;
+    font-size: 13px;
+    text-align: center;
+}
+
+@media (max-width: 480px) {
+    .form-acceso.acceso-cliente {
+        padding: 25px 21px;
+    }
+
+    .form-acceso.acceso-cliente h2 {
+        font-size: 25px;
+    }
+}

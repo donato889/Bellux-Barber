@@ -1,0 +1,128 @@
+.clientes-dueno {
+    width: 100%;
+    color: #f5f5f5;
+}
+
+.clientes-titulo {
+    margin: 0 0 8px;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.clientes-descripcion {
+    margin: 0 0 25px;
+    color: #888;
+    font-size: 13px;
+}
+
+.clientes-lista {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 18px;
+}
+
+.cliente-card {
+    padding: 22px;
+    border: 1px solid #353535;
+    border-radius: 10px;
+    background: linear-gradient(145deg, #222, #1a1a1a);
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.cliente-card:hover {
+    border-color: rgba(214, 182, 92, 0.4);
+    transform: translateY(-2px);
+}
+
+.cliente-card-superior {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding-bottom: 17px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid #353535;
+}
+
+.cliente-inicial {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: rgba(214, 182, 92, 0.13);
+    color: #d6b65c;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+}
+
+.cliente-card h3 {
+    margin: 0;
+    color: #f5f5f5;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.cliente-card-superior span {
+    display: block;
+    margin-top: 5px;
+    color: #888;
+    font-size: 11px;
+}
+
+.cliente-datos {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.cliente-dato {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 12px;
+}
+
+.cliente-dato span {
+    color: #888;
+}
+
+.cliente-dato strong {
+    color: #e5e5e5;
+    font-weight: 500;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.cliente-puntos {
+    color: #e2c46e !important;
+}
+
+.clientes-vacio,
+.clientes-cargando,
+.clientes-error {
+    padding: 30px 20px;
+    border: 1px dashed #444;
+    border-radius: 10px;
+    color: #999;
+    text-align: center;
+    font-size: 13px;
+}
+
+.clientes-error {
+    border-color: rgba(190, 75, 75, 0.3);
+    color: #e58b8b;
+}
+
+@media (max-width: 600px) {
+    .clientes-lista {
+        grid-template-columns: 1fr;
+    }
+
+    .cliente-card {
+        padding: 18px;
+    }
+}

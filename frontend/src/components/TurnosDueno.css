@@ -1,0 +1,164 @@
+.turnos-dueno {
+    width: 100%;
+    color: #f5f5f5;
+}
+
+.turnos-dueno .turnos-titulo {
+    margin: 0 0 8px;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.turnos-descripcion {
+    margin: 0 0 25px;
+    color: #888;
+    font-size: 13px;
+}
+
+.turnos-mensaje {
+    padding: 13px 16px;
+    margin-bottom: 18px;
+    border: 1px solid rgba(214, 182, 92, 0.25);
+    border-radius: 8px;
+    background: rgba(214, 182, 92, 0.08);
+    color: #e2c46e;
+    font-size: 13px;
+}
+
+.turnos-error {
+    padding: 13px 16px;
+    margin-bottom: 18px;
+    border: 1px solid rgba(190, 75, 75, 0.3);
+    border-radius: 8px;
+    background: rgba(190, 75, 75, 0.08);
+    color: #e58b8b;
+    font-size: 13px;
+}
+
+.turnos-lista {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 18px;
+}
+
+.turno-card {
+    padding: 22px;
+    border: 1px solid #353535;
+    border-radius: 10px;
+    background: linear-gradient(145deg, #222, #1a1a1a);
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.turno-card:hover {
+    border-color: rgba(214, 182, 92, 0.4);
+    transform: translateY(-2px);
+}
+
+.turno-card-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 15px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid #353535;
+}
+
+.turno-card-superior h3 {
+    margin: 0;
+    color: #f5f5f5;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.turno-estado {
+    padding: 6px 10px;
+    border-radius: 20px;
+    background: rgba(214, 182, 92, 0.12);
+    color: #e2c46e;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.turno-estado.realizado {
+    background: rgba(114, 167, 123, 0.12);
+    color: #8bc797;
+}
+
+.turno-datos {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.turno-dato {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 12px;
+}
+
+.turno-dato span {
+    color: #888;
+}
+
+.turno-dato strong {
+    color: #e5e5e5;
+    font-weight: 500;
+    text-align: right;
+}
+
+.turno-precio {
+    color: #e2c46e !important;
+}
+
+.turno-accion {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border: 1px solid #d6b65c;
+    border-radius: 6px;
+    background: linear-gradient(135deg, #e2c46e, #c5a448);
+    color: #171717;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.turno-accion:hover:not(:disabled) {
+    background: transparent;
+    color: #e2c46e;
+}
+
+.turno-accion:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.turnos-vacio,
+.turnos-cargando {
+    padding: 35px 20px;
+    border: 1px dashed #444;
+    border-radius: 10px;
+    color: #999;
+    text-align: center;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .turnos-lista {
+        grid-template-columns: 1fr;
+    }
+
+    .turno-card {
+        padding: 18px;
+    }
+
+    .turno-card-superior {
+        align-items: flex-start;
+    }
+}

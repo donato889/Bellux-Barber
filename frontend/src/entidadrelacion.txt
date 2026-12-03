@@ -1,0 +1,29 @@
+CLIENTE
+---------
+id_cliente (PK)
+nombre
+telefono
+email
+
+
+SERVICIO
+--------
+id_servicio (PK)
+nombre_servicio
+precio
+duracion
+
+
+TURNO
+-------
+id_turno (PK)
+fecha
+hora
+estado ---------------------> reservado, cancelado, completado
+id_cliente (FK)
+id_servicio (FK)
+
+
+
+Un cliente puede tener varios turnos
+Un servicio puede estar en varios turnos
